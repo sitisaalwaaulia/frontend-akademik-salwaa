@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Kelas - Dashboard Akademik</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-graduation-cap logo-icon"></i>
+                <span class="logo-text">Akademik</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li>
+                    <a href="index.html"><i class="fas fa-home"></i><span>Beranda</span></a>
+                </li>
+                <li class="menu-item dropdown active">
+                    <a href="index.html">
+                        <i class="fas fa-database"></i>
+                        <span>Data</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="siswa.html"><i class="fas fa-user-graduate"></i><span>Siswa</span></a></li>
+                        <li><a href="kelas.html" class="active"><i class="fas fa-chalkboard-teacher"></i><span>Kelas</span></a></li>
+                        <li><a href="jurusan.html"><i class="fas fa-building"></i><span>Jurusan</span></a></li>
+                    </ul>
+                </li>
+                 <li>
+                    <a href="pengaturan.html"><i class="fas fa-cog"></i><span>Pengaturan</span></a>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-title">
+                    <h1>Data Kelas</h1>
+                    <p>Manajemen data kelas dan wali kelas</p>
+                </div>
+                <div class="header-profile">
+                    <i class="fas fa-bell notification-icon"></i>
+                    <div class="profile-info">
+                        <img src="https://i.pravatar.cc/150?u=a042581f4e29026704d" alt="Foto Profil">
+                        <div class="profile-details">
+                            <span class="profile-name">Admin Sofa</span>
+                            <span class="profile-role">Administrator</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="content-area">
+                <div class="data-table-container">
+                    <div class="action-bar">
+                        <button class="btn btn-primary" id="addClassBtn"><i class="fas fa-plus"></i> Tambah Kelas</button>
+                        <div class="search-filter">
+                             <input type="text" placeholder="Cari kelas atau wali kelas...">
+                             <button class="btn-search"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Kode Kelas</th>
+                                <th>Nama Kelas</th>
+                                <th>Jurusan</th>
+                                <th>Wali Kelas</th>
+                                <th class="text-center">Jumlah Siswa</th>
+                                <th class="text-center">Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>X-PPLG-A</td>
+                                <td>Kelas X PPLG 1</td>
+                                <td>Pengembangan Perangkat Lunak dan Gim</td>
+                                <td>Muhammad Khalid, S.Sn.</td>
+                                <td class="text-center">32</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                                    </td>
+                            </tr>
+                            <tr>
+                                <td>X-PPLG-B</td>
+                                <td>Kelas X PPLG 2</td>
+                                <td>Pengembangan Perangkat Lunak dan Gim</td>
+                                <td>Siti Aminah, S.Kom.</td>
+                                <td class="text-center">34</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>X-PPLG-C</td>
+                                <td>Kelas X PPLG 3</td>
+                                <td>Pengembangan Perangkat Lunak dan Gim</td>
+                                <td>Siti Zulfatulhajar, S.Kom.</td>
+                                <td class="text-center">34</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                                    </td>
+                            </tr>
+                            <tr>
+                                <td>X-BCF-A</td>
+                                <td>Kelas X BCF 1</td>
+                                <td>Broadcasting dan Perfilman</td>
+                                <td>Aulia, S.Kom.</td>
+                                <td class="text-center">34</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                                 </td>
+                            </tr>
+                            <tr>
+                                <td>X-BCF-2</td>
+                                <td>Kelas X BCF 2</td>
+                                <td>Broadcasting dan Perfilman</td>
+                                <td>Lily, S.Kom.</td>
+                                <td class="text-center">34</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>X-ANM-A</td>
+                                <td>Kelas X ANM 1</td>
+                                <td>Animasi</td>
+                                <td>Yullyani, S.Kom.</td>
+                                <td class="text-center">34</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>X-ANM-B</td>
+                                <td>Kelas X ANM 2</td>
+                                <td>Animasi</td>
+                                <td>Lia Aprillianti, S.Kom.</td>
+                                <td class="text-center">34</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>X-TO-A</td>
+                                <td>Kelas X TO 1</td>
+                                <td>Teknik Otomotif</td>
+                                <td>Sandi, S.Kom.</td>
+                                <td class="text-center">34</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>X-TO-B</td>
+                                <td>Kelas X TO 2</td>
+                                <td>Teknik Otomotif</td>
+                                <td>Rahmat Hidayat, S.Kom.</td>
+                                <td class="text-center">34</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>X-TPFL-A</td>
+                                <td>Kelas X TPFL 1</td>
+                                <td>Teknik Pengelasan dan Fabrikasi Logam</td>
+                                <td>Muhammad Fajri, S.Kom.</td>
+                                <td class="text-center">34</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+
+                        </tbody>
+                    </table>
+
+                    <div class="pagination">
+                        <a href="#">&laquo;</a>
+                        <a href="#" class="active">1</a>
+                        <a href="#">2</a>
+                        <a href="#">&raquo;</a>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>&copy; 2024 Kelompok SOFA X PPLG 3. All Rights Reserved.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Modal for adding/editing class -->
+    <div class="modal" id="classModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Tambah Kelas Baru</h2>
+                <span class="close">&times;</span>
+            </div>
+            <form id="classForm">
+                <div class="form-group">
+                    <label for="kodeKelas">Kode Kelas:</label>
+                    <input type="text" id="kodeKelas" required>
+                </div>
+                <div class="form-group">
+                    <label for="namaKelas">Nama Kelas:</label>
+                    <input type="text" id="namaKelas" required>
+                </div>
+                <div class="form-group">
+                    <label for="jurusan">Jurusan:</label>
+                    <input type="text" id="jurusan" required>
+                </div>
+                <div class="form-group">
+                    <label for="waliKelas">Wali Kelas:</label>
+                    <input type="text" id="waliKelas" required>
+                </div>
+                <div class="form-group">
+                    <label for="jumlahSiswa">Jumlah Siswa:</label>
+                    <input type="number" id="jumlahSiswa" min="0" value="0" required>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">Batal</button>
+                    <button type="submit" class="btn btn-primary">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const dropdown = document.querySelector('.dropdown > a');
+            dropdown.addEventListener('click', function(e) {
+                e.preventDefault();
+                const parent = this.parentElement;
+                parent.classList.toggle('active');
+
+                const submenu = parent.querySelector('.submenu');
+                if (parent.classList.contains('active')) {
+                    submenu.style.maxHeight = submenu.scrollHeight + "px";
+                } else {
+                    submenu.style.maxHeight = null;
+                }
+            });
+            
+            // Otomatis buka dropdown jika aktif
+            const activeDropdown = document.querySelector('.dropdown.active');
+            if (activeDropdown) {
+                 const submenu = activeDropdown.querySelector('.submenu');
+                 submenu.style.maxHeight = submenu.scrollHeight + "px";
+            }
+
+            // Modal functionality
+            const modal = document.getElementById('classModal');
+            const addClassBtn = document.getElementById('addClassBtn');
+            const closeBtn = document.querySelector('.close');
+            const cancelBtn = document.getElementById('cancelBtn');
+            const classForm = document.getElementById('classForm');
+            const tbody = document.querySelector('tbody');
+
+            // Show modal
+            addClassBtn.addEventListener('click', () => {
+                modal.classList.add('show');
+            });
+
+            // Hide modal
+            closeBtn.addEventListener('click', () => {
+                modal.classList.remove('show');
+            });
+
+            cancelBtn.addEventListener('click', () => {
+                modal.classList.remove('show');
+            });
+
+            // Close modal when clicking outside
+            window.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove('show');
+                }
+            });
+
+            // Form submit
+            classForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const kodeKelas = document.getElementById('kodeKelas').value;
+                const namaKelas = document.getElementById('namaKelas').value;
+                const jurusan = document.getElementById('jurusan').value;
+                const waliKelas = document.getElementById('waliKelas').value;
+                const jumlahSiswa = document.getElementById('jumlahSiswa').value;
+
+                // Create new row
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${kodeKelas}</td>
+                    <td>${namaKelas}</td>
+                    <td>${jurusan}</td>
+                    <td>${waliKelas}</td>
+                    <td class="text-center">${jumlahSiswa}</td>
+                    <td class="action-buttons">
+                        <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                        <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+
+                // Reset form and close modal
+                classForm.reset();
+                modal.classList.remove('show');
+            });
+
+            // Delete functionality
+            tbody.addEventListener('click', (e) => {
+                if (e.target.classList.contains('btn-delete') || e.target.closest('.btn-delete')) {
+                    e.target.closest('tr').remove();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

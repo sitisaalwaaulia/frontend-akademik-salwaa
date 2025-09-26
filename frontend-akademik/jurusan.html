@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Jurusan - Dashboard Akademik</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-graduation-cap logo-icon"></i>
+                <span class="logo-text">Akademik</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li>
+                    <a href="index.html"><i class="fas fa-home"></i><span>Beranda</span></a>
+                </li>
+                <li class="menu-item dropdown active">
+                    <a href="index.html">
+                        <i class="fas fa-database"></i>
+                        <span>Data</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="siswa.html"><i class="fas fa-user-graduate"></i><span>Siswa</span></a></li>
+                        <li><a href="kelas.html"><i class="fas fa-chalkboard-teacher"></i><span>Kelas</span></a></li>
+                        <li><a href="jurusan.html" class="active"><i class="fas fa-building"></i><span>Jurusan</span></a></li>
+                    </ul>
+                </li>
+                 <li>
+                    <a href="pengaturan.html"><i class="fas fa-cog"></i><span>Pengaturan</span></a>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-title">
+                    <h1>Data Jurusan</h1>
+                    <p>Manajemen data program kejuruan</p>
+                </div>
+                <div class="header-profile">
+                    <i class="fas fa-bell notification-icon"></i>
+                    <div class="profile-info">
+                        <img src="https://i.pravatar.cc/150?u=a042581f4e29026704d" alt="Foto Profil">
+                        <div class="profile-details">
+                            <span class="profile-name">Admin</span>
+                            <span class="profile-role">Administrator</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="content-area">
+                <div class="data-table-container">
+                    <div class="action-bar">
+                        <button class="btn btn-primary" id="addMajorBtn"><i class="fas fa-plus"></i> Tambah Jurusan</button>
+                        <div class="search-filter">
+                             <input type="text" placeholder="Cari jurusan...">
+                             <button class="btn-search"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Kode Jurusan</th>
+                                <th>Nama Jurusan</th>
+                                <th>Kepala Jurusan</th>
+                                <th class="text-center">Jumlah Kelas</th>
+                                <th class="text-center">Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>PPLG</td>
+                                <td>Pengembangan Perangkat Lunak dan Gim</td>
+                                <td>Indah Permatasari, S.Kom.</td>
+                                <td class="text-center">9</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>BCF</td>
+                                <td>Broadcasting dan Perfilman</td>
+                                <td>Rahmat Hidayat, S.I.Kom.</td>
+                                <td class="text-center">6</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>ANM</td>
+                                <td>Animasi</td>
+                                <td>Shinta Aulia, S.Sn.</td>
+                                <td class="text-center">6</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            </td>
+                            </tr>
+                            <tr>
+                                <td>TO</td>
+                                <td>Teknik Otomotif</td>
+                                <td>Muhammad Yusuf, S.T.</td>
+                                <td class="text-center">6</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            </tr>
+                            <tr>
+                                <td>TPFL</td>
+                                <td>Teknik Pengelasan dan Fabrikasi Logam</td>
+                                <td>Andi Wijaya, S.T.</td>
+                                <td class="text-center">5</td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                    <div class="pagination">
+                        <a href="#" class="active">1</a>
+                        <a href="#">&raquo;</a>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>&copy; 2024 Kelompok SOFA X PPLG 3. All Rights Reserved.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Modal for adding/editing major -->
+    <div class="modal" id="majorModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Tambah Jurusan Baru</h2>
+                <span class="close">&times;</span>
+            </div>
+            <form id="majorForm">
+                <div class="form-group">
+                    <label for="kodeJurusan">Kode Jurusan:</label>
+                    <input type="text" id="kodeJurusan" required>
+                </div>
+                <div class="form-group">
+                    <label for="namaJurusan">Nama Jurusan:</label>
+                    <input type="text" id="namaJurusan" required>
+                </div>
+                <div class="form-group">
+                    <label for="kepalaJurusan">Kepala Jurusan:</label>
+                    <input type="text" id="kepalaJurusan" required>
+                </div>
+                <div class="form-group">
+                    <label for="jumlahKelas">Jumlah Kelas:</label>
+                    <input type="number" id="jumlahKelas" min="0" value="0" required>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">Batal</button>
+                    <button type="submit" class="btn btn-primary">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const dropdown = document.querySelector('.dropdown > a');
+            dropdown.addEventListener('click', function(e) {
+                e.preventDefault();
+                const parent = this.parentElement;
+                parent.classList.toggle('active');
+
+                const submenu = parent.querySelector('.submenu');
+                if (parent.classList.contains('active')) {
+                    submenu.style.maxHeight = submenu.scrollHeight + "px";
+                } else {
+                    submenu.style.maxHeight = null;
+                }
+            });
+
+            // Otomatis buka dropdown jika aktif
+            const activeDropdown = document.querySelector('.dropdown.active');
+            if (activeDropdown) {
+                 const submenu = activeDropdown.querySelector('.submenu');
+                 submenu.style.maxHeight = submenu.scrollHeight + "px";
+            }
+
+            // Modal functionality
+            const modal = document.getElementById('majorModal');
+            const addMajorBtn = document.getElementById('addMajorBtn');
+            const closeBtn = document.querySelector('.close');
+            const cancelBtn = document.getElementById('cancelBtn');
+            const majorForm = document.getElementById('majorForm');
+            const tbody = document.querySelector('tbody');
+
+            // Show modal
+            addMajorBtn.addEventListener('click', () => {
+                modal.classList.add('show');
+            });
+
+            // Hide modal
+            closeBtn.addEventListener('click', () => {
+                modal.classList.remove('show');
+            });
+
+            cancelBtn.addEventListener('click', () => {
+                modal.classList.remove('show');
+            });
+
+            // Close modal when clicking outside
+            window.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove('show');
+                }
+            });
+
+            // Form submit
+            majorForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const kodeJurusan = document.getElementById('kodeJurusan').value;
+                const namaJurusan = document.getElementById('namaJurusan').value;
+                const kepalaJurusan = document.getElementById('kepalaJurusan').value;
+                const jumlahKelas = document.getElementById('jumlahKelas').value;
+
+                // Create new row
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${kodeJurusan}</td>
+                    <td>${namaJurusan}</td>
+                    <td>${kepalaJurusan}</td>
+                    <td class="text-center">${jumlahKelas}</td>
+                    <td class="action-buttons">
+                        <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                        <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+
+                // Reset form and close modal
+                majorForm.reset();
+                modal.classList.remove('show');
+            });
+
+            // Delete functionality
+            tbody.addEventListener('click', (e) => {
+                if (e.target.classList.contains('btn-delete') || e.target.closest('.btn-delete')) {
+                    e.target.closest('tr').remove();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

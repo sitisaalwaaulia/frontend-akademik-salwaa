@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Siswa - Dashboard Akademik</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-graduation-cap logo-icon"></i>
+                <span class="logo-text">Akademik</span>
+            </div>
+            <ul class="sidebar-menu">
+                <li>
+                    <a href="index.html"><i class="fas fa-home"></i><span>Beranda</span></a>
+                </li>
+                <li class="menu-item dropdown active">
+                    <a href="index.html">
+                        <i class="fas fa-database"></i>
+                        <span>Data</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="siswa.html" class="active"><i class="fas fa-user-graduate"></i><span>Siswa</span></a></li>
+                        <li><a href="kelas.html"><i class="fas fa-chalkboard-teacher"></i><span>Kelas</span></a></li>
+                        <li><a href="jurusan.html"><i class="fas fa-building"></i><span>Jurusan</span></a></li>
+                    </ul>
+                </li>
+                 <li>
+                    <a href="pengaturan.html"><i class="fas fa-cog"></i><span>Pengaturan</span></a>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-title">
+                    <h1>Data Siswa</h1>
+                    <p>Manajemen data siswa terdaftar</p>
+                </div>
+                <div class="header-profile">
+                    <i class="fas fa-bell notification-icon"></i>
+                    <div class="profile-info">
+                        <img src="https://i.pravatar.cc/150?u=a042581f4e29026704d" alt="Foto Profil">
+                        <div class="profile-details">
+                            <span class="profile-name">Admin Sofa</span>
+                            <span class="profile-role">Administrator</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="content-area">
+                <div class="data-table-container">
+                    <div class="action-bar">
+                        <button class="btn btn-primary" id="addStudentBtn"><i class="fas fa-plus"></i> Tambah Siswa</button>
+                        <div class="search-filter">
+                             <input type="text" placeholder="Cari siswa...">
+                             <button class="btn-search"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>NIS</th>
+                                <th>Nama Lengkap</th>
+                                <th>Kelas</th>
+                                <th>Jurusan</th>
+                                <th>Status</th>
+                                <th class="text-center">Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2024001</td>
+                                <td>Syakila Ramadani</td>
+                                <td>X PPLG 1</td>
+                                <td>Pengembangan Perangkat  Lunak dan Gim</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2024002</td>
+                                <td>Raissa Wulan Noviana</td>
+                                <td>X PPLG 2</td>
+                                <td>Pengembangan Perangkat  Lunak dan Gim</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2024003</td>
+                                <td>Siti Salwa Aulia</td>
+                                <td>X PPLG 3</td>
+                                <td>Pengembangan Perangkat  Lunak dan Gim</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td>2024004</td>
+                                <td>Nazwa Anindri Chairunnisa</td>
+                                <td>X BCF 1</td>
+                                <td>BRoadcasting dan Perfilman</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td>2024005</td>
+                                <td>Citra Zivana Aprillia</td>
+                                <td>X BCF 2</td>
+                                <td>Broadcasting dan Perfilman</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td>2024006</td>
+                                <td>Syafa Alisya Zahra</td>
+                                <td>X ANM 1</td>
+                                <td>Animasi</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td>2024007</td>
+                                <td>Quinna Latifa Saputra</td>
+                                <td>X ANM 2</td>
+                                <td>Animasi</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td>2024008</td>
+                                <td>Awigya Dzakwan Nugraha</td>
+                                <td>X TO 1</td>
+                                <td>Teknik Otomotif</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td>2024009</td>
+                                <td>Muhammad Agus Heriawan</td>
+                                <td>X TO 2</td>
+                                <td>Teknik Otomotif</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td>20240010</td>
+                                <td>Ahmad MUzakki</td>
+                                <td>X TPFL 1</td>
+                                <td>Teknik Pengelasan dan Fabrikasi Logam</td>
+                                <td><span class="status-active">Aktif</span></td>
+                                <td class="action-buttons">
+                                    <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="pagination">
+                        <a href="#">&laquo;</a>
+                        <a href="#" class="active">1</a>
+                        <a href="#">2</a>
+                        <a href="#">3</a>
+                        <a href="#">&raquo;</a>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>&copy; 2024 Kelompok SOFA X PPLG 3. All Rights Reserved.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Modal for adding/editing student -->
+    <div class="modal" id="studentModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Tambah Siswa Baru</h2>
+                <span class="close">&times;</span>
+            </div>
+            <form id="studentForm">
+                <div class="form-group">
+                    <label for="nis">NIS:</label>
+                    <input type="text" id="nis" required>
+                </div>
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" required>
+                </div>
+                <div class="form-group">
+                    <label for="kelas">Kelas:</label>
+                    <input type="text" id="kelas" required>
+                </div>
+                <div class="form-group">
+                    <label for="jurusan">Jurusan:</label>
+                    <input type="text" id="jurusan" required>
+                </div>
+                <div class="form-group">
+                    <label for="status">Status:</label>
+                    <select id="status" required>
+                        <option value="Aktif">Aktif</option>
+                        <option value="Nonaktif">Nonaktif</option>
+                    </select>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">Batal</button>
+                    <button type="submit" class="btn btn-primary">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const dropdown = document.querySelector('.dropdown > a');
+            dropdown.addEventListener('click', function(e) {
+                e.preventDefault();
+                const parent = this.parentElement;
+                parent.classList.toggle('active');
+
+                // Jika ingin dropdown terbuka secara default di halaman ini
+                if(parent.classList.contains('active')) {
+                    const submenu = parent.querySelector('.submenu');
+                    submenu.style.maxHeight = submenu.scrollHeight + "px";
+                }
+            });
+
+            // Otomatis buka dropdown jika aktif
+            const activeDropdown = document.querySelector('.dropdown.active');
+            if(activeDropdown) {
+                 const submenu = activeDropdown.querySelector('.submenu');
+                 submenu.style.maxHeight = submenu.scrollHeight + "px";
+            }
+
+            // Modal functionality
+            const modal = document.getElementById('studentModal');
+            const addStudentBtn = document.getElementById('addStudentBtn');
+            const closeBtn = document.querySelector('.close');
+            const cancelBtn = document.getElementById('cancelBtn');
+            const studentForm = document.getElementById('studentForm');
+            const tbody = document.querySelector('tbody');
+
+            // Show modal
+            addStudentBtn.addEventListener('click', () => {
+                modal.classList.add('show');
+            });
+
+            // Hide modal
+            closeBtn.addEventListener('click', () => {
+                modal.classList.remove('show');
+            });
+
+            cancelBtn.addEventListener('click', () => {
+                modal.classList.remove('show');
+            });
+
+            // Close modal when clicking outside
+            window.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove('show');
+                }
+            });
+
+            // Form submit
+            studentForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const nis = document.getElementById('nis').value;
+                const nama = document.getElementById('nama').value;
+                const kelas = document.getElementById('kelas').value;
+                const jurusan = document.getElementById('jurusan').value;
+                const status = document.getElementById('status').value;
+
+                // Create new row
+                const tr = document.createElement('tr');
+                const statusClass = status === 'Aktif' ? 'status-active' : 'status-nonaktif';
+                tr.innerHTML = `
+                    <td>${nis}</td>
+                    <td>${nama}</td>
+                    <td>${kelas}</td>
+                    <td>${jurusan}</td>
+                    <td><span class="${statusClass}">${status}</span></td>
+                    <td class="action-buttons">
+                        <button class="btn-icon btn-edit"><i class="fas fa-pencil-alt"></i></button>
+                        <button class="btn-icon btn-delete"><i class="fas fa-trash"></i></button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+
+                // Reset form and close modal
+                studentForm.reset();
+                modal.classList.remove('show');
+            });
+
+            // Delete functionality
+            tbody.addEventListener('click', (e) => {
+                if (e.target.classList.contains('btn-delete') || e.target.closest('.btn-delete')) {
+                    e.target.closest('tr').remove();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
